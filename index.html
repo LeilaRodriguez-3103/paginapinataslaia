@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio | Piñatas Laia</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Íconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- Fuentes desde Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+     <div class="logo">
+       <img src="logo.jfif" alt="Logo" />
+      </div>
+     <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+     <ul class="nav-links" id="nav-links">
+       <li><a href="index.html">Inicio</a></li>
+       <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+       <li><a href="servicios.html">Servicios</a></li>
+       <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main>
+    <section class="seccion hero">
+      <h1 class="animate-on-load">¡Bienvenid@s a Piñatas Laia!</h1>
+      <p class="animate-on-load">Creamos piñatas únicas, hechas a mano con mucho amor en Maldonado 🎨</p>
+      <p class="animate-on-load">Explorá nuestros servicios y descubrí cómo podemos hacer tu celebración inolvidable 💫</p>
+
+      <h2 class="animate-on-load">Galería de piñatas</h2>
+  
+      <!-- Swiper -->
+      <div class="swiper mySwiper">
+       <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="piñatasonic.jfif" alt="Piñata 1" /></div>
+          <div class="swiper-slide"><img src="piñataleon.jfif" alt="Piñata 2" /></div>
+          <div class="swiper-slide"><img src="piñata5.jfif" alt="Piñata 3" /></div>
+          <div class="swiper-slide"><img src="piñatastitch.jfif" alt="Piñata 4" /></div>
+          <div class="swiper-slide"><img src="piñatamanzana.jfif" alt="Piñata 5" /></div>
+          <div class="swiper-slide"><img src="MICKEY.jfif" alt="Piñata 6" /></div>
+          <div class="swiper-slide"><img src="minecraft.jfif" alt="Piñata 7" /></div>
+          <div class="swiper-slide"><img src="charmander.jfif" alt="Piñata 8" /></div>
+          <div class="swiper-slide"><img src="cuatrodra.jfif" alt="Piñata 9" /></div>
+          <div class="swiper-slide"><img src="rapunzel.jfif" alt="Piñata 10" /></div>
+          <div class="swiper-slide"><img src="hp.jfif" alt="Piñata 11" /></div>
+          <!-- Añadí más imágenes según quieras -->
+        </div>
+        <!-- Controles -->
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+  <p>📧 <a href="mailto:pinataslaia1906@gmail.com">pinataslaia1906@gmail.com</a></p>
+  <p><a href="https://wa.me/59897567704" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i> WhatsApp</a> |<a href="https://instagram.com/pinatas_laia" target="_blank" class="social-icon"><i class="fab fa-instagram"></i> Instagram</a> |<a href="https://facebook.com/share/15rXtVy6s7/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i> Facebook</a> |<a href="https://www.tiktok.com/@piatas.laia" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i> TikTok</a> </p>
+  <p>© 2025 Piñatas Laia | Todos los derechos reservados 🎈</p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggleBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+  <!-- Botones flotantes -->
+   <a href="https://wa.me/59897567704" class="floating-btn whatsapp" target="_blank" title="Escribir por WhatsApp"><i class="fab fa-whatsapp"></i></a>
+   <a href="https://instagram.com/pinatas_laia" class="floating-btn instagram" target="_blank" title="Ver en Instagram"><i class="fab fa-instagram"></i></a>
+   <a href="https://facebook.com/share/15rXtVy6s7/" class="floating-btn facebook" target="_blank" title="Ver en Facebook"><i class="fab fa-facebook-f"></i></a>
+   <a href="https://www.tiktok.com/@piatas.laia" class="floating-btn tiktok" target="_blank" title="Ver en TikTok"><i class="fab fa-tiktok"></i></a>
+
+   <script>
+     const swiper = new Swiper(".mySwiper", {
+       loop: true,
+       pagination: {
+          el: ".swiper-pagination",
+          clickable: true
+        },
+       navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev"
+        },
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false
+        }
+     });
+    </script>
+
+</body>
+</html>

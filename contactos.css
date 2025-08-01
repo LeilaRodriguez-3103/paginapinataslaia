@@ -1,0 +1,61 @@
+/* === contacto.css === */
+
+/* Reducimos espacio entre secciones */
+.seccion {
+  padding: 40px 20px;
+  margin-bottom: 30px;
+}
+
+/* Íconos en medios de contacto */
+.contacto-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.contacto-item {
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contacto-item i {
+  font-size: 1.3rem;
+  color: #ff5e99;
+}
+
+/* Tarjetas de horarios */
+.horarios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.horario-card {
+  background: #fff5f9;
+  border: 2px solid #ffcce0;
+  border-radius: 10px;
+  padding: 15px 20px;
+  flex: 1 1 200px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(255, 94, 153, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.horario-card:hover {
+  transform: translateY(-4px);
+}
+
+.horario-card h4 {
+  margin: 0 0 8px;
+  color: #ff4f8b;
+}
+
+.horario-card.cerrado {
+  background: #fbe9ec;
+  color: #999;
+  border-color: #e0bfc6;
+}

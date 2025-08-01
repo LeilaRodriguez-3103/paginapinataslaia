@@ -1,0 +1,500 @@
+/* 🔄 Reset básico para todos los elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 🌼 Fondo general que se mueve con el scroll (sin parallax) */
+body {
+    font-family: 'Lato',sans-serif;
+    line-height: 1.6;
+    color: #333333;
+
+    /* Imagen de fondo que se mueve con el contenido */
+    background-image: url('fondo.jfif');     /* 🌸 Imagen de fondo */
+    background-repeat: repeat-y;             /* 📜 Repetir verticalmente si es necesario */
+    background-position: center top;         /* 📍 Centrado arriba */
+    background-size: cover;                  /* 📐 Cubrir todo el ancho */
+    background-attachment: scroll;           /* ✅ Fondo se desplaza con la página */
+}
+
+/* Fuente divertida para encabezados y logo */
+h1, h2, h3, .logo {
+  font-family: 'Fredoka', cursive;
+  color: #ff69b4; /* Rosa fuerte para los títulos */
+}
+
+/* 📌 Barra de navegación */
+.navbar {
+  background: url('navbar.jfif') no-repeat center center;
+  background-size: cover;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; /* 🆕 Necesario para el menú móvil */
+}
+
+/*logo de la marca*/
+.navbar .logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #333333; /* Mismo tono marrón oscuro */
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6);
+}
+
+/* 📄 Menú de navegación (horizontal en desktop) */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+/* 🔗 Enlaces del menú (mejor contraste con fondo claro) */
+.navbar a {
+    color: #333333; /* gris */
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.6); /* Sombra clara opcional */
+    font-family: 'Fredoka', cursive;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #ff69b4; /* Rosa fuerte al pasar el mouse */
+}
+
+/* 🌈 Estilo de navbar al hacer scroll */
+.navbar.scrolled {
+  background: #ffe6ec; /* Fondo rosa muy claro */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+.navbar.scrolled a,
+.navbar.scrolled .logo {
+  color: #333333; /* Letras oscuras para contraste */
+  text-shadow: none; /* Opcional: quitar sombra clara */
+}
+
+/* ☰ Botón de menú para móviles */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #333333;
+    cursor: pointer;
+}
+
+/* 🖼️ Imagen del logo redonda */
+.logo img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;              /* 🔵 Hace que sea redonda */
+    object-fit: cover;               /* ✂️ Recorta bien si no es cuadrada */
+    border: 2px solid white;         /* ⚪ Borde blanco decorativo */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2); /* 🌫️ Sombra suave */
+}
+
+/* 🧾 Estilo de secciones */
+.seccion {
+    padding: 4rem 2rem;
+    min-height: 80vh;
+    background-color: rgba(255, 255, 255, 0.85); /* 🌤️ Fondo semi-transparente para legibilidad */
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Separación sutil entre secciones */
+    color: #333;
+    margin: 1rem auto;
+    max-width: 1000px;
+    border-radius: 10px;
+}
+
+/* ✨ Estilo específico para la sección "Inicio" */
+.hero {
+    text-align: center;
+    background-color: rgba(255, 230, 236, 0.9);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+}
+
+/* 📬 Pie de página */
+footer {
+    background: url('navbar.jfif') no-repeat center center; /* Imagen de fondo igual que la navbar */
+    background-size: cover; /* Asegura que la imagen cubra todo el pie de página */
+    color: #333333;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+/* 📱 Responsive: estilo para móviles */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        display: none;
+        background-color: #f1abb7;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+/* 🧭 Scroll suave al hacer clic en enlaces del menú */
+html {
+    scroll-behavior: smooth;
+}
+
+/* iconos de redes */
+.social-icon {
+  color: #333333;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #ffd1dc; /* Tono rosado claro */
+}
+
+footer i {
+  margin-right: 5px;
+}
+
+
+/* 🔘 Botones flotantes */
+.floating-btn {
+  position: fixed;
+  bottom: 20px;
+  z-index: 1000;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 24px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.floating-btn:hover {
+  transform: scale(1.1);
+}
+
+/* WhatsApp a la derecha */
+.floating-btn.whatsapp {
+  right: 20px;
+  background-color: #25D366;
+}
+
+/* Instagram a la izquierda */
+.floating-btn.instagram {
+  right: 80px;
+  background-color: #e4405f;
+}
+
+/* Facebook */
+.floating-btn.facebook {
+  right: 140px; /* Ajusta la distancia desde la derecha */
+  background-color: #3b5998; /* Azul Facebook */
+}
+
+/* TikTok */
+.floating-btn.tiktok {
+  right: 200px; /* Ajusta según gustes */
+  background-color: #010101; /* Negro TikTok */
+}
+
+
+/* carrusel */
+
+.swiper-slide img {
+  width: 100%;
+  height: auto;               /* 🔁 Permite que se ajuste la altura natural */
+  object-fit: contain;        /* ✅ Muestra la imagen completa sin recorte */
+  display: block;
+  margin: 0 auto;
+  max-height: 100%;
+}
+
+.swiper {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  background-color: white; /* O un color claro para cuando la imagen no llene todo */
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;         /* 🔁 Altura flexible */
+  padding: 1rem;
+}
+
+/*Animaciones*/
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Aplica la animación */
+.animate-on-load {
+  animation: fadeInUp 1s ease forwards;
+  opacity: 0; /* Oculta antes de animar */
+}
+
+/*pedidos*/
+.pasos-pedido, .servicios-lista {
+  margin: 1.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.pasos-pedido li,
+.servicios-lista li {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.pasos-pedido li strong {
+  color: #e4405f;
+}
+
+#pedido h3 {
+  margin-top: 2rem;
+  color: #ff69b4;
+}
+
+/* Imagen de precios */
+#servicios img {
+  max-width: 50%; 
+  height: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: block; /* Para asegurarse de que se centre bien */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ✅ Estilos esenciales para responsive navbar */
+.navbar {
+  position: relative;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #333333;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+    z-index: 1100;
+    position: relative;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: #333333;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: rgba(255, 235, 245, 0.95);
+    width: 100%;
+    padding: 1rem 0;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    z-index: 1000;
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .nav-links a {
+    color: #333;
+    font-size: 1.1rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links a:hover {
+    background-color: #ffd1dc;
+  }
+}
+
+
+/*horarios*/
+.horarios ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 1rem;
+}
+
+.horarios li {
+  margin-bottom: 0.5rem;
+}
+
+.horarios strong {
+  color: #e4405f; /* rosado fuerte */
+}
+
+.pedido-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 1.5rem;
+  justify-items: center;
+}
+
+.pedido-card {
+  width: 100%;
+  max-width: 320px;
+  background: #fff6f8;
+  border: 2px solid #ff80ab;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease;
+}
+
+.pedido-card:hover {
+  transform: translateY(-6px);
+}
+
+.pedido-card i {
+  font-size: 2rem;
+  color: #ff4081;
+  margin-bottom: 0.6rem;
+}
+
+.pedido-card h4 {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+/* Responsive para móviles */
+@media screen and (max-width: 700px) {
+  .pedido-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tarjetas para métodos de pago */
+.metodos-pago {
+ display: flex;
+ flex-wrap: wrap;
+ gap: 1rem;
+ margin: 1rem 0;
+}
+
+.pago-card {
+ background: #fce4ec;
+ border-radius: 10px;
+ padding: 0.7rem 1rem;
+ display: flex;
+ align-items: center;
+ gap: 0.5rem;
+ font-weight: 600;
+ color: #c2185b;
+ box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.pago-card i {
+ color: #ad1457;
+}
+
+.sobre-nosotras-contenido {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+.imagen-nosotras {
+  flex: 1 1 300px;
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  object-fit: cover;
+  border: 3px solid #ffd1dc;
+}
+
+.texto-nosotras {
+  flex: 2 1 400px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sobre-nosotras-contenido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .imagen-nosotras {
+    max-width: 90%;
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Nosotros | Piñatas Laia</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Íconos Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Fuentes desde Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+   <nav class="navbar">
+     <div class="logo">
+       <img src="logo.jfif" alt="Logo" />
+      </div>
+     <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+     <ul class="nav-links" id="nav-links">
+       <li><a href="index.html">Inicio</a></li>
+       <li><a href="sobre-nosotros.html">Sobre nosotros</a></li>
+       <li><a href="servicios.html">Servicios</a></li>
+       <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion sobre-nosotras-contenido">
+     <div class="texto-nosotras animate-on-load">
+       <h2>Sobre Nosotras</h2>
+       <p>Somos Leila y Sasha, hermanas unidas por la creatividad, la pasión por las manualidades y el deseo de hacer felices a otros a través de nuestras piñatas 🎉.</p>
+       <p>Desde 2024 comenzamos este hermoso emprendimiento familiar en Maldonado. Cada piñata que hacemos está llena de dedicación, detalles y mucho cariño 💕.</p>
+       <p>Nos encanta trabajar de forma personalizada: vos nos contás tu idea, y nosotras la convertimos en una creación única ✨.</p>
+       <p>Gracias por acompañarnos y confiar en nuestro arte 🎨.</p>
+      </div>
+     <img src="leilaysasha.jfif" alt="Leila y Sasha" class="imagen-nosotras animate-on-load" />
+    </section>
+  </main>
+
+   <footer>
+  <p>📧 <a href="mailto:pinataslaia1906@gmail.com">pinataslaia1906@gmail.com</a></p>
+  <p><a href="https://wa.me/59897567704" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i> WhatsApp</a> |<a href="https://instagram.com/pinatas_laia" target="_blank" class="social-icon"><i class="fab fa-instagram"></i> Instagram</a> |<a href="https://facebook.com/share/15rXtVy6s7/" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i> Facebook</a> |<a href="https://www.tiktok.com/@piatas.laia" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i> TikTok</a> </p>
+  <p>© 2025 Piñatas Laia | Todos los derechos reservados 🎈</p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    toggleBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+
+  <!-- Botones flotantes -->
+  <a href="https://wa.me/59897567704" class="floating-btn whatsapp" target="_blank" title="Escribir por WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <a href="https://instagram.com/pinatas_laia" class="floating-btn instagram" target="_blank" title="Ver en Instagram"><i class="fab fa-instagram"></i></a>
+  <a href="https://facebook.com/share/15rXtVy6s7/" class="floating-btn facebook" target="_blank" title="Ver en Facebook"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://www.tiktok.com/@piatas.laia" class="floating-btn tiktok" target="_blank" title="Ver en TikTok"><i class="fab fa-tiktok"></i></a>
+
+</body>
+</html>
